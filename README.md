@@ -106,3 +106,7 @@ Os diálogos usam o Radix já instalado, com fechamento por Escape e gestão de 
 ## Licença
 
 Distribuído sob licença MIT. Consulte [LICENSE](LICENSE).
+
+---
+
+Se este projeto te ajuda, você pode apoiar com um café: [buymeacoffee.com/lucasleria](https://buymeacoffee.com/lucasleria)
