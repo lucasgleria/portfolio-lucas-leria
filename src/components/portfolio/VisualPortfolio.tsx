@@ -6,6 +6,7 @@ import {
   ArrowUpRight,
   BookOpen,
   Code2,
+  Coffee,
   Github,
   Linkedin,
   Mail,
@@ -407,6 +408,15 @@ export function VisualPortfolio({
           >
             <Mail aria-hidden="true" className="size-4" />
             {text.email}
+          </a>
+          <a
+            href={portfolioData.contact.support}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-2 rounded hover:underline focus-visible:outline-2 focus-visible:outline-[#0b2114]"
+          >
+            <Coffee aria-hidden="true" className="size-4" />
+            {text.support}
           </a>
         </div>
       </section>

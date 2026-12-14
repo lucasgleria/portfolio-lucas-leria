@@ -72,6 +72,7 @@ export const visualCopy = {
     contactText:
       'Let’s talk about your project, share ideas or explore what we can build together.',
     email: 'Send an email',
+    support: 'Buy me a coffee',
     backToTop: 'Back to top',
     footer: 'Built with curiosity. Powered by code.',
   },
@@ -146,6 +147,7 @@ export const visualCopy = {
     contactText:
       'Vamos conversar sobre seu projeto, trocar ideias ou descobrir o que podemos construir juntos.',
     email: 'Enviar e-mail',
+    support: 'Me pague um café',
     backToTop: 'Voltar ao topo',
     footer: 'Feito com curiosidade. Movido a código.',
   },

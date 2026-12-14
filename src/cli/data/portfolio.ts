@@ -9,6 +9,7 @@ export interface PortfolioData {
     email: string
     github: string
     linkedin: string
+    support: string
   }
 }
 
@@ -21,5 +22,6 @@ export const portfolioData: PortfolioData = {
     email: 'lucasleria17@gmail.com',
     github: 'https://github.com/lucasgleria',
     linkedin: 'https://www.linkedin.com/in/lucasleria',
+    support: 'https://buymeacoffee.com/lucasleria',
   },
 }
