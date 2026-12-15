@@ -11,7 +11,7 @@ export { isPrivateInformationRequest } from './assistant-privacy'
 type Intent = 'greeting' | 'thanks' | 'project' | 'projects' | 'skills' | 'education' | 'learning' | 'languages' | 'experience' | 'contact' | 'unknown' | 'clarify' | 'private'
 export type ProfessionalAnswer = { response: string; links: AssistantLink[]; suggestions: string[]; intent: Intent; facts: { id: string; content: unknown }[]; generate: boolean }
 const normalize = (value: string) => normalizeQuestion(value).replace(/[^a-z0-9]+/g, ' ').trim()
-const aliases: Record<string, string[]> = { Rendller: ['rendler'], 'vault-template': ['vault template', 'vaulttemplate'], 'Treino IA': ['treinoia'], 'Classes Points': ['classespoints'], 'chat-lleria': ['chat lleria', 'gemini chatbot'] }
+const aliases: Record<string, string[]> = { Rendller: ['rendler'], 'vault-template': ['vault template', 'vaulttemplate'], 'Treino IA': ['treinoia'], 'Classes Points': ['classespoints'], 'chat-lleria': ['chat lleria', 'gemini chatbot'], 'Portfolio Michelle Fracaro': ['michelle fracaro', 'portfolio da michelle', 'portfolio michelle'] }
 const findProjects = (query: string) => productionProjects.filter(project => [project.name, ...(aliases[project.name] ?? [])].some(name => ` ${query} `.includes(` ${normalize(name)} `)))
 const globalTopic = /formacao|education|degree|certific|curso|bix|qlik|pentaho|learning|idioma|ingles|english|cefr|contato|contact|curriculo|resume|experien|trajetoria|background|principais habilidades|main skills|quais.*projetos|which.*projects|show.*projects|projetos de|projects in|all projects|todos os projetos/
 

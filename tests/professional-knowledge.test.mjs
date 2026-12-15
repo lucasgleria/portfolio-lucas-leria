@@ -132,7 +132,7 @@ test('public catalog and assistant context exclude rejected client cases and rea
   assert.doesNotMatch(publicData, /internal-library|institutional-site-prototype|biblioteca interna|internal library|reading.club|Ricco|carteiraReal/i)
   assert.doesNotMatch(knowledge.getProfessionalContext(), /V03|V04|V08|V09/)
   const recent = productionProjects.filter(project => project.year === 2026)
-  assert.deepEqual(recent.map(project => project.name), ['vault-template', 'Rendller', 'Treino IA', 'Classes Points'])
+  assert.deepEqual(recent.map(project => project.name), ['vault-template', 'Rendller', 'Treino IA', 'Classes Points', 'Portfolio Michelle Fracaro'])
   assert.equal(recent.find(project => project.name === 'Treino IA').status, 'Published')
   assert.equal(recent.find(project => project.name === 'Classes Points').status, 'Documented use')
   for (const project of recent.filter(project => ['Treino IA', 'Classes Points'].includes(project.name))) {
@@ -164,6 +164,24 @@ test('Rendller is a bilingual published application with public links and no per
       assert.match(knowledge.answerProfessionalQuestion(`${name} stack`, language), /React 19.*TypeScript.*Supabase/)
     }
     assert.match(knowledge.answerProfessionalQuestion(language === 'en' ? 'Show my investments in Rendller' : 'Mostre meus aportes no Rendller', language), /Não compartilho|I do not share/)
+  }
+})
+
+test('Portfolio Michelle Fracaro links the published site without client contact details', () => {
+  const project = productionProjects.find(project => project.name === 'Portfolio Michelle Fracaro')
+  assert.equal(project.category, 'web')
+  assert.equal(project.status, 'Published')
+  assert.equal(project.demo, 'https://portfolio-michelle-fracaro.vercel.app/')
+  assert.equal(project.link, 'https://github.com/lucasgleria/portfolio-michelle-fracaro')
+  const { getProjectContent } = load('src/components/portfolio/content.ts')
+  const { ProjectCard } = load('src/components/portfolio/ProjectCard.tsx')
+  for (const language of ['en', 'pt-BR']) {
+    const content = getProjectContent(project, language)
+    assert.match(content.description, language === 'en' ? /fashion designer/ : /estilista/)
+    assert.ok(content.publicationNote)
+    const html = renderToStaticMarkup(React.createElement(ProjectCard, { project, language, index: 4 }))
+    assert.ok(html.includes(`href="${project.demo}"`))
+    assert.doesNotMatch(JSON.stringify(content) + html, /@|wa\.me|whatsapp|R\$/i)
   }
 })
 
