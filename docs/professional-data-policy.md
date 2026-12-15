@@ -53,7 +53,7 @@ O produto `vault-template` foi verificado diretamente no repositório **público
 
 ## Manutenção
 
-A fonte compartilhada é `src/cli/data/professional-profile.ts`. O perfil em português e inglês, os comandos profissionais e o assistente utilizam esses dados. O catálogo `src/cli/data/productionProjects.ts` inclui vault-template, Rendller, Treino IA, Classes Points e os projetos anteriores. Links são opcionais: um resumo técnico não autoriza divulgar repositório privado ou painel operacional. As contagens são calculadas. A seleção e as pendências estão em [Revisão dos projetos recentes](recent-projects-publication-review.md).
+A fonte compartilhada é `src/cli/data/professional-profile.ts`. O perfil em português e inglês, os comandos profissionais e o assistente utilizam esses dados. O catálogo `src/cli/data/productionProjects.ts` inclui vault-template, Rendller, Treino IA, Classes Points, Portfolio Michelle Fracaro e os projetos anteriores. Links são opcionais: um resumo técnico não autoriza divulgar repositório privado ou painel operacional. As contagens são calculadas. A seleção e as pendências estão em [Revisão dos projetos recentes](recent-projects-publication-review.md).
 
 Rendller integra o catálogo normalmente como aplicação publicada, com os links públicos autorizados pelo proprietário. Relatórios privados de auditoria ficam na pasta ignorada `tmp/`, separados dos arquivos destinados à publicação e do contexto do assistente; a autorização dos links não equivale à conclusão dessa revisão independente. O assistente reconhece as grafias Rendller e Rendler e recusa pedidos de registros financeiros pessoais.
 

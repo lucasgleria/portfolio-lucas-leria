@@ -243,6 +243,24 @@ const portugueseProjects: Record<
     publicationNote:
       'Case técnico. O painel do professor e os registros reais de turmas não fazem parte de uma demonstração pública.',
   },
+  'Portfolio Michelle Fracaro': {
+    description:
+      'Portfólio de uma página para a estilista Michelle Fracaro, com suas coleções, bastidores e conquistas. Inclui um manequim de moulage em 3D feito com three.js e verificações automáticas antes de cada publicação.',
+    role: 'Desenvolvedor Front-end',
+    features: [
+      'Página única com as seções Sobre, Coleções, Bastidores, Conquistas e Contato',
+      'Manequim de moulage em 3D renderizado no navegador com three.js',
+      'Galerias das coleções com imagens WebP carregadas sob demanda e dimensões fixas',
+      'Suporte a movimento reduzido',
+      'Páginas de termos de uso e privacidade',
+    ],
+    results: [
+      'Site publicado em dezembro de 2026',
+      'Testes automáticos cobrem coleções, mídias, páginas legais e configuração de publicação',
+    ],
+    publicationNote:
+      'Feito para Michelle Fracaro. Fotos, vídeo e textos pertencem a ela e aos fotógrafos creditados; código e 3D por Lucas Leria.',
+  },
   'chat-lleria': {
     description:
       'Chatbot com inteligência artificial usando a API Google Gemini 1.5 Flash. Possui quatro perfis de interação — recrutador, desenvolvedor, cliente e estudante — com respostas personalizadas sobre o currículo.',
